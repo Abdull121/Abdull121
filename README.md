@@ -251,12 +251,12 @@ Stuck on an error? These are the fixes I use most often:
 ## 📊 GitHub stats
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.shion.dev/api?username=Abdull121&show_icons=true&include_all_commits=true&count_private=false&hide_border=true&bg_color=0D1117&title_color=EC6A2E&icon_color=EC6A2E&text_color=C9D1D9" alt="Abdullah's GitHub stats" />
-  <img height="165" src="https://streak-stats.demolab.com/?user=Abdull121&hide_border=true&background=0D1117&ring=EC6A2E&fire=EC6A2E&currStrNum=FFFFFF&sideNums=FFFFFF&currStrLabel=EC6A2E&sideLabels=C9D1D9&dates=8B949E&stroke=30363D" alt="GitHub streak" />
+  <img width="49%" src="https://github-readme-stats.shion.dev/api?username=Abdull121&show_icons=true&include_all_commits=true&hide_rank=true&hide=issues,contribs&card_width=420&line_height=32&bg_color=0D1117&title_color=EC6A2E&icon_color=EC6A2E&text_color=C9D1D9&border_color=30363D&border_radius=14&custom_title=GitHub%20at%20a%20glance" alt="GitHub at a glance: stars, commits and pull requests" />
+  <img width="49%" src="https://streak-stats.demolab.com/?user=Abdull121&hide_current_streak=true&card_width=420&card_height=173&background=0D1117&border=30363D&border_radius=14&ring=EC6A2E&fire=EC6A2E&currStrNum=FFFFFF&sideNums=FFFFFF&currStrLabel=EC6A2E&sideLabels=C9D1D9&dates=8B949E&stroke=30363D" alt="Total contributions and longest streak" />
 </p>
 
 <p align="center">
-  <img height="150" src="https://github-readme-stats.shion.dev/api/top-langs/?username=Abdull121&layout=compact&hide_border=true&bg_color=0D1117&title_color=EC6A2E&text_color=C9D1D9" alt="Most used languages" />
+  <img width="99%" src="https://github-readme-stats.shion.dev/api/top-langs/?username=Abdull121&layout=compact&hide=html,css&langs_count=6&card_width=850&bg_color=0D1117&title_color=EC6A2E&text_color=C9D1D9&border_color=30363D&border_radius=14" alt="Most used languages" />
 </p>
 
 <p align="center">
