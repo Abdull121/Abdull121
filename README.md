@@ -95,8 +95,26 @@ I'm a software engineer who builds web and mobile products that solve real busin
 ## ⭐ What clients say
 
 <p align="center">
-  <a href="https://www.fiverr.com/muhammadabdu464"><img src="https://img.shields.io/badge/Fiverr-5.0%20%E2%98%85%E2%98%85%E2%98%85%E2%98%85%E2%98%85-1DBF73?style=flat-square&logo=fiverr&logoColor=white" alt="Rated 5.0 on Fiverr" /></a>
+  <a href="https://www.fiverr.com/muhammadabdu464">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/reviews-dark.svg" />
+      <img src="./assets/reviews-light.svg" width="100%" alt="Fiverr reviews, rated 5.0: natsback (US, repeat client, 5+ orders), pettigrew77 (US), skyebsu (UK), etinan1 (UK) and fandumapp (Nigeria). Full text below." />
+    </picture>
+  </a>
 </p>
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/abdullah121/">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/recommendations-dark.svg" />
+      <img src="./assets/recommendations-light.svg" width="100%" alt="LinkedIn recommendations from Galilée ZOA, Victor Joseph Edet and Muhammad Moiz Ur Rehman Khan. Full text below." />
+    </picture>
+  </a>
+</p>
+
+<details>
+<summary><b>Read the reviews as text</b></summary>
+<br />
 
 <table>
   <tr>
@@ -131,6 +149,9 @@ I'm a software engineer who builds web and mobile products that solve real busin
   </tr>
 </table>
 
+> “Abdullah set up my Play Console and delivered the first production build of my app, tested and working.”
+> — **natsback** 🇺🇸 · Fiverr · another order
+
 **From LinkedIn recommendations**
 
 > “From zero to live, Abdullah got his hands on my app project, a Duolingo for preparing german exams. Papagei is now on both stores thanks to his high-level expertise.”
@@ -141,6 +162,8 @@ I'm a software engineer who builds web and mobile products that solve real busin
 
 > “I had the pleasure of working with Muhammad Abdullah, a talented React Native Developer skilled in Expo, web, Firebase, and Appwrite.”
 > — **Muhammad Moiz Ur Rehman Khan**, Founder at KonceptGTM (managed Abdullah directly)
+
+</details>
 
 <p align="center"><a href="https://abdullahdev.engineer/#testimonials">Read all reviews →</a></p>
 
