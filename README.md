@@ -1,26 +1,261 @@
-<h1 align="center">Hi I'm Muhammad Abdullah</h1>
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:181D23,100:EC6A2E&height=210&section=header&text=Muhammad%20Abdullah&fontSize=50&fontColor=ffffff&fontAlignY=36&desc=Mobile%20%C2%B7%20Full-stack%20%C2%B7%20AI%20automation&descSize=18&descAlignY=58&animation=fadeIn" alt="Muhammad Abdullah — Mobile, Full-stack and AI automation developer" width="100%" />
+</p>
 
-<h3 align="center">A passionate Software Engineer</h3>
+<p align="center">
+  <a href="https://abdullahdev.engineer">
+    <img src="https://readme-typing-svg.demolab.com?font=Outfit&weight=500&size=22&pause=1200&color=EC6A2E&center=true&vCenter=true&width=620&lines=I+build+React+Native+%26+Expo+apps;Full-stack+SaaS+with+Next.js+%26+FastAPI;AI+automations+that+save+real+hours;I+fix+broken+Expo+%26+EAS+builds" alt="I build React Native & Expo apps, full-stack SaaS with Next.js & FastAPI, AI automations, and fix broken Expo builds" />
+  </a>
+</p>
 
-
-# 💫 About Me:
-I build high-performance web and mobile products that solve real business problems without taking months to ship. As an Software Engineer, my core focus is on rapid development and AI-driven automation. I help founders, agencies, and businesses transform bottlenecks into scalable, automated systems. Whether it’s building a geofenced workforce management tool, a comprehensive e-commerce mobile app, or automating backend workflows, I prioritize speed, clean architecture, and tangible business impact.<br><br>How I bring value to your business:<br><br>Rapid Mobile & Web Apps: Delivering seamless cross-platform experiences (iOS/Android) using React Native, Expo, and Next.js.<br><br>Smart Backend Automation: Eliminating manual data entry and optimizing business workflows using n8n, FastAPI, Supabase, Appwrite and firebase<br><br>Modern UI/UX: Crafting responsive, intuitive, and modern interfaces (using TypeScript & NativeWind) that users actually love to use.<br><br>I don't just write code; I architect solutions that save time and increase conversions
-
-
-## 🌐 Socials:
-[![Behance](https://img.shields.io/badge/Behance-1769ff?logo=behance&logoColor=white)](https://behance.net/https://www.behance.net/abdullahimran18) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/https://linkedin.com/in/abdullah121) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:abdullahimran8875@gmail.com) 
-
-# 💻 Tech Stack:
-![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white) ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![PHP](https://img.shields.io/badge/php-%23777BB4.svg?style=for-the-badge&logo=php&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white) ![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=for-the-badge&logo=Cloudflare&logoColor=white) ![Firebase](https://img.shields.io/badge/firebase-%23039BE5.svg?style=for-the-badge&logo=firebase) ![Heroku](https://img.shields.io/badge/heroku-%23430098.svg?style=for-the-badge&logo=heroku&logoColor=white) ![Render](https://img.shields.io/badge/Render-%46E3B7.svg?style=for-the-badge&logo=render&logoColor=white) ![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white) ![.Net](https://img.shields.io/badge/.NET-5C2D91?style=for-the-badge&logo=.net&logoColor=white) ![Context-API](https://img.shields.io/badge/Context--Api-000000?style=for-the-badge&logo=react) ![Expo](https://img.shields.io/badge/expo-1C1E24?style=for-the-badge&logo=expo&logoColor=#D04A37) ![FastAPI](https://img.shields.io/badge/FastAPI-005571?style=for-the-badge&logo=fastapi) ![Express.js](https://img.shields.io/badge/express.js-%23404d59.svg?style=for-the-badge&logo=express&logoColor=%2361DAFB) ![jQuery](https://img.shields.io/badge/jquery-%230769AD.svg?style=for-the-badge&logo=jquery&logoColor=white) ![JWT](https://img.shields.io/badge/JWT-black?style=for-the-badge&logo=JSON%20web%20tokens) ![NPM](https://img.shields.io/badge/NPM-%23CB3837.svg?style=for-the-badge&logo=npm&logoColor=white) ![Next JS](https://img.shields.io/badge/Next-black?style=for-the-badge&logo=next.js&logoColor=white) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![React Native](https://img.shields.io/badge/react_native-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![React Query](https://img.shields.io/badge/-React%20Query-FF4154?style=for-the-badge&logo=react%20query&logoColor=white) ![React Router](https://img.shields.io/badge/React_Router-CA4245?style=for-the-badge&logo=react-router&logoColor=white) ![React Hook Form](https://img.shields.io/badge/React%20Hook%20Form-%23EC5990.svg?style=for-the-badge&logo=reacthookform&logoColor=white) ![Redux](https://img.shields.io/badge/redux-%23593d88.svg?style=for-the-badge&logo=redux&logoColor=white) ![SASS](https://img.shields.io/badge/SASS-hotpink.svg?style=for-the-badge&logo=SASS&logoColor=white) ![Strapi](https://img.shields.io/badge/strapi-%232E7EEA.svg?style=for-the-badge&logo=strapi&logoColor=white) ![Vite](https://img.shields.io/badge/vite-%23646CFF.svg?style=for-the-badge&logo=vite&logoColor=white) ![Yarn](https://img.shields.io/badge/yarn-%232C8EBB.svg?style=for-the-badge&logo=yarn&logoColor=white) ![Nginx](https://img.shields.io/badge/nginx-%23009639.svg?style=for-the-badge&logo=nginx&logoColor=white) ![Appwrite](https://img.shields.io/badge/Appwrite-%23FD366E.svg?style=for-the-badge&logo=appwrite&logoColor=white) ![Firebase](https://img.shields.io/badge/firebase-a08021?style=for-the-badge&logo=firebase&logoColor=ffcd34) ![MariaDB](https://img.shields.io/badge/MariaDB-003545?style=for-the-badge&logo=mariadb&logoColor=white) ![MicrosoftSQLServer](https://img.shields.io/badge/Microsoft%20SQL%20Server-CC2927?style=for-the-badge&logo=microsoft%20sql%20server&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white) ![Adobe XD](https://img.shields.io/badge/Adobe%20XD-470137?style=for-the-badge&logo=Adobe%20XD&logoColor=#FF61F6) ![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white) ![Dribbble](https://img.shields.io/badge/Dribbble-EA4C89?style=for-the-badge&logo=dribbble&logoColor=white) ![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=for-the-badge&logo=Canva&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/github%20actions-%232671E5.svg?style=for-the-badge&logo=githubactions&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![Gitea](https://img.shields.io/badge/Gitea-34495E?style=for-the-badge&logo=gitea&logoColor=5D9425) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![Jest](https://img.shields.io/badge/-jest-%23C21325?style=for-the-badge&logo=jest&logoColor=white) ![Playwright](https://img.shields.io/badge/-playwright-%232EAD33?style=for-the-badge&logo=playwright&logoColor=white) ![Notion](https://img.shields.io/badge/Notion-%23000000.svg?style=for-the-badge&logo=notion&logoColor=white) ![Twilio](https://img.shields.io/badge/Twilio-F22F46?style=for-the-badge&logo=Twilio&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.shion.dev/api?username=Abdull121&theme=dark&hide_border=false&include_all_commits=true&count_private=false)<br/>
-![](https://streak-stats.demolab.com/?user=Abdull121&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.shion.dev/api/top-langs/?username=Abdull121&theme=dark&hide_border=false&include_all_commits=true&count_private=false&layout=compact)
-
-## 🏆 GitHub Trophies
-![](https://github-profile-trophy.vercel.app/?username=Abdull121&theme=radical&no-frame=false&no-bg=false&margin-w=4)
+<p align="center">
+  <a href="https://abdullahdev.engineer"><img src="https://img.shields.io/badge/Portfolio-abdullahdev.engineer-EC6A2E?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
+  <a href="https://www.linkedin.com/in/abdullah121/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="https://www.fiverr.com/muhammadabdu464"><img src="https://img.shields.io/badge/Fiverr-5.0%20%E2%98%85-1DBF73?style=for-the-badge&logo=fiverr&logoColor=white" alt="Fiverr — rated 5.0" /></a>
+  <a href="mailto:abdullahimran8875@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+  <a href="https://www.behance.net/abdullahimran18"><img src="https://img.shields.io/badge/Behance-1769FF?style=for-the-badge&logo=behance&logoColor=white" alt="Behance" /></a>
+</p>
 
 ---
 
+## 👋 About me
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+I'm a software engineer who builds web and mobile products that solve real business problems, without taking months to ship. I work with founders, agencies and businesses to turn bottlenecks into fast, scalable, automated systems.
+
+- 📱 **Mobile apps** — cross-platform iOS & Android apps with React Native and Expo, from MVP to store release
+- 🌐 **Web & SaaS** — Next.js and React products, dashboards and admin panels
+- ⚙️ **Backends** — FastAPI, Supabase, Appwrite and Firebase
+- 🤖 **AI automation** — n8n, LLM APIs and Whisper workflows that remove manual work
+- 🛠️ **App rescue** — fixing broken or AI-generated apps, Expo/EAS build errors and Play Store rejections
+
+> I don't just write code; I design solutions that save time and keep working after hand-over.
+
+<table>
+  <tr>
+    <td>🔭 <b>Latest</b></td>
+    <td><a href="https://abdullahdev.engineer/projects/ai-content-automation/">AI Content Automation</a> — open source</td>
+  </tr>
+  <tr>
+    <td>💬 <b>Ask me about</b></td>
+    <td>React Native, Expo, EAS builds, Next.js, n8n, AI workflows</td>
+  </tr>
+  <tr>
+    <td>🤝 <b>Open to</b></td>
+    <td>Freelance projects and remote opportunities</td>
+  </tr>
+  <tr>
+    <td>📫 <b>Reach me</b></td>
+    <td><a href="mailto:abdullahimran8875@gmail.com">abdullahimran8875@gmail.com</a></td>
+  </tr>
+</table>
+
+---
+
+## 🚀 Featured work
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <p align="center"><a href="https://abdullahdev.engineer/projects/ai-content-automation/"><img src="https://abdullahdev.engineer/content-automation/cover.webp" alt="AI Content Automation" height="220" /></a></p>
+      <h3>🎬 AI Content Automation</h3>
+      <p>Bulk-upload 50+ short videos. Whisper and an LLM write the titles, descriptions and hashtags, and posts go out to YouTube and Instagram on an audience-timezone schedule. <b>An estimated 50 hours of manual work saved per month.</b></p>
+      <p><code>Next.js</code> <code>Appwrite</code> <code>Groq Whisper</code> <code>LLM</code> <code>YouTube API</code> <code>Instagram API</code></p>
+      <a href="https://abdullahdev.engineer/projects/ai-content-automation/">Case study</a> · <a href="https://github.com/Abdull121/Ai-Content-Automation">Source code</a>
+    </td>
+    <td width="50%" valign="top">
+      <p align="center"><a href="https://abdullahdev.engineer/projects/ai-recruitment-automation/"><img src="https://abdullahdev.engineer/ai-recruitment-automation.webp" alt="AI Recruitment Automation" height="220" /></a></p>
+      <h3>🧠 AI Recruitment Automation</h3>
+      <p>A recruitment workflow connecting application email, n8n, AI screening and WhatsApp follow-up, with clearer scoring rules for more consistent evaluations.</p>
+      <p><code>n8n</code> <code>AI agents</code> <code>WhatsApp</code> <code>Prompt design</code></p>
+      <a href="https://abdullahdev.engineer/projects/ai-recruitment-automation/">Case study</a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <p align="center"><a href="https://abdullahdev.engineer/projects/konceptcentral-mobile/"><img src="https://abdullahdev.engineer/konceptCentral.webp" alt="Workforce Management Mobile App" height="220" /></a></p>
+      <h3>📍 Workforce Management App</h3>
+      <p>GPS clock-in/out, task assignment and routing, team chat and payroll in one mobile app — live on Google Play.</p>
+      <p><code>React Native</code> <code>Expo</code> <code>FastAPI</code> <code>PostgreSQL</code> <code>TanStack Query</code></p>
+      <a href="https://abdullahdev.engineer/projects/konceptcentral-mobile/">Case study</a> · <a href="https://play.google.com/store/apps/details?id=com.abdulldev.timeclockingkonceptnext">Google Play</a>
+    </td>
+    <td width="50%" valign="top">
+      <p align="center"><a href="https://abdullahdev.engineer/projects/baby-mart/"><img src="https://abdullahdev.engineer/babymart.webp" alt="Baby Mart E-commerce Mobile App" height="220" /></a></p>
+      <h3>🛍️ Baby Mart E-commerce App</h3>
+      <p>A shopping app for baby care products with search and filters, Google sign-in, cart, order tracking and push notifications — live on Google Play.</p>
+      <p><code>React Native</code> <code>Expo</code> <code>NativeWind</code> <code>Appwrite</code></p>
+      <a href="https://abdullahdev.engineer/projects/baby-mart/">Case study</a> · <a href="https://play.google.com/store/apps/details?id=com.babymart.app">Google Play</a>
+    </td>
+  </tr>
+</table>
+
+<p align="center"><a href="https://abdullahdev.engineer/projects/"><b>See all projects →</b></a></p>
+
+---
+
+## ⭐ What clients say
+
+<p align="center">
+  <a href="https://www.fiverr.com/muhammadabdu464"><img src="https://img.shields.io/badge/Fiverr-5.0%20%E2%98%85%E2%98%85%E2%98%85%E2%98%85%E2%98%85-1DBF73?style=flat-square&logo=fiverr&logoColor=white" alt="Rated 5.0 on Fiverr" /></a>
+</p>
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <p>“Abdullah did an exceptional job diagnosing and fixing a build issue that had the app completely unable to compile.”</p>
+      <sub><b>natsback</b> 🇺🇸 · Fiverr · <b>Repeat client, 5+ orders</b></sub>
+    </td>
+    <td width="50%" valign="top">
+      <p>“Abdullah delivered an extremely thorough and honest code audit.”</p>
+      <sub><b>natsback</b> 🇺🇸 · Fiverr · another order</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <p>“Great work! and I look forward to working with him again.”</p>
+      <sub><b>pettigrew77</b> 🇺🇸 · Fiverr</sub>
+    </td>
+    <td width="50%" valign="top">
+      <p>“Was very hardworking regarding the project”</p>
+      <sub><b>skyebsu</b> 🇬🇧 · Fiverr</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <p>“Trustworthy and Professional”</p>
+      <sub><b>etinan1</b> 🇬🇧 · Fiverr</sub>
+    </td>
+    <td width="50%" valign="top">
+      <p>“Amazing developer.”</p>
+      <sub><b>fandumapp</b> 🇳🇬 · Fiverr</sub>
+    </td>
+  </tr>
+</table>
+
+**From LinkedIn recommendations**
+
+> “From zero to live, Abdullah got his hands on my app project, a Duolingo for preparing german exams. Papagei is now on both stores thanks to his high-level expertise.”
+> — **Galilée ZOA**, Client · Papagei app
+
+> “He stepped in, delivered exactly what was needed, and was incredibly cost-effective too.”
+> — **Victor Joseph Edet**, Director of Innovation at Victor360 Brand Limited · Client
+
+> “I had the pleasure of working with Muhammad Abdullah, a talented React Native Developer skilled in Expo, web, Firebase, and Appwrite.”
+> — **Muhammad Moiz Ur Rehman Khan**, Founder at KonceptGTM (managed Abdullah directly)
+
+<p align="center"><a href="https://abdullahdev.engineer/#testimonials">Read all reviews →</a></p>
+
+---
+
+## 📚 Free troubleshooting guides
+
+Stuck on an error? These are the fixes I use most often:
+
+- 📱 [**React Native & Expo errors**](https://abdullahdev.engineer/guides/react-native-expo-errors/) — Unable to resolve module, Expo Go incompatible, native module not found, EAS/Gradle build failed, Play Console target API level and more
+- ⚛️ [**React & Next.js errors**](https://abdullahdev.engineer/guides/react-nextjs-errors/) — Too many re-renders, hydration failed, unique key prop, "use client", Can't resolve 'fs'
+
+---
+
+## 💻 Tech stack
+
+<table>
+  <tr>
+    <td><b>Mobile</b></td>
+    <td>
+      <img src="https://img.shields.io/badge/React_Native-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React Native" />
+      <img src="https://img.shields.io/badge/Expo-000020?style=for-the-badge&logo=expo&logoColor=white" alt="Expo" />
+      <img src="https://img.shields.io/badge/NativeWind-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white" alt="NativeWind" />
+    </td>
+  </tr>
+  <tr>
+    <td><b>Frontend</b></td>
+    <td>
+      <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React" />
+      <img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white" alt="Next.js" />
+      <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" />
+      <img src="https://img.shields.io/badge/JavaScript-323330?style=for-the-badge&logo=javascript&logoColor=F7DF1E" alt="JavaScript" />
+      <img src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white" alt="Tailwind CSS" />
+      <img src="https://img.shields.io/badge/Redux-593D88?style=for-the-badge&logo=redux&logoColor=white" alt="Redux" />
+      <img src="https://img.shields.io/badge/React_Query-FF4154?style=for-the-badge&logo=reactquery&logoColor=white" alt="React Query" />
+      <img src="https://img.shields.io/badge/React_Hook_Form-EC5990?style=for-the-badge&logo=reacthookform&logoColor=white" alt="React Hook Form" />
+      <img src="https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white" alt="Vite" />
+    </td>
+  </tr>
+  <tr>
+    <td><b>Backend & data</b></td>
+    <td>
+      <img src="https://img.shields.io/badge/Python-3670A0?style=for-the-badge&logo=python&logoColor=FFDD54" alt="Python" />
+      <img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white" alt="FastAPI" />
+      <img src="https://img.shields.io/badge/Node.js-5FA04E?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js" />
+      <img src="https://img.shields.io/badge/Express-404D59?style=for-the-badge&logo=express&logoColor=61DAFB" alt="Express" />
+      <img src="https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white" alt="Supabase" />
+      <img src="https://img.shields.io/badge/Appwrite-FD366E?style=for-the-badge&logo=appwrite&logoColor=white" alt="Appwrite" />
+      <img src="https://img.shields.io/badge/Firebase-DD2C00?style=for-the-badge&logo=firebase&logoColor=white" alt="Firebase" />
+      <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL" />
+      <img src="https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white" alt="MongoDB" />
+      <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL" />
+    </td>
+  </tr>
+  <tr>
+    <td><b>AI & automation</b></td>
+    <td>
+      <img src="https://img.shields.io/badge/n8n-EA4B71?style=for-the-badge&logo=n8n&logoColor=white" alt="n8n" />
+      <img src="https://img.shields.io/badge/LLM_APIs-412991?style=for-the-badge&logo=openai&logoColor=white" alt="LLM APIs" />
+      <img src="https://img.shields.io/badge/Whisper-10A37F?style=for-the-badge&logo=openai&logoColor=white" alt="Whisper" />
+      <img src="https://img.shields.io/badge/Twilio-F22F46?style=for-the-badge&logo=twilio&logoColor=white" alt="Twilio" />
+    </td>
+  </tr>
+  <tr>
+    <td><b>Cloud & tools</b></td>
+    <td>
+      <img src="https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Vercel" />
+      <img src="https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonwebservices&logoColor=FF9900" alt="AWS" />
+      <img src="https://img.shields.io/badge/Cloudflare-F38020?style=for-the-badge&logo=cloudflare&logoColor=white" alt="Cloudflare" />
+      <img src="https://img.shields.io/badge/Render-46E3B7?style=for-the-badge&logo=render&logoColor=black" alt="Render" />
+      <img src="https://img.shields.io/badge/Nginx-009639?style=for-the-badge&logo=nginx&logoColor=white" alt="Nginx" />
+      <img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white" alt="GitHub Actions" />
+      <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
+      <img src="https://img.shields.io/badge/Jest-C21325?style=for-the-badge&logo=jest&logoColor=white" alt="Jest" />
+      <img src="https://img.shields.io/badge/Playwright-2EAD33?style=for-the-badge&logo=playwright&logoColor=white" alt="Playwright" />
+      <img src="https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white" alt="Figma" />
+    </td>
+  </tr>
+</table>
+
+<sub>Also worked with: C · C++ · PHP · .NET · Microsoft SQL Server · MariaDB · Strapi · jQuery · Sass · Heroku · Notion · Adobe XD · Canva</sub>
+
+---
+
+## 📊 GitHub stats
+
+<p align="center">
+  <img height="165" src="https://github-readme-stats.shion.dev/api?username=Abdull121&show_icons=true&include_all_commits=true&count_private=false&hide_border=true&bg_color=0D1117&title_color=EC6A2E&icon_color=EC6A2E&text_color=C9D1D9" alt="Abdullah's GitHub stats" />
+  <img height="165" src="https://streak-stats.demolab.com/?user=Abdull121&hide_border=true&background=0D1117&ring=EC6A2E&fire=EC6A2E&currStrNum=FFFFFF&sideNums=FFFFFF&currStrLabel=EC6A2E&sideLabels=C9D1D9&dates=8B949E&stroke=30363D" alt="GitHub streak" />
+</p>
+
+<p align="center">
+  <img height="150" src="https://github-readme-stats.shion.dev/api/top-langs/?username=Abdull121&layout=compact&hide_border=true&bg_color=0D1117&title_color=EC6A2E&text_color=C9D1D9" alt="Most used languages" />
+</p>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Abdull121/Abdull121/output/github-contribution-grid-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Abdull121/Abdull121/output/github-contribution-grid-snake.svg" />
+    <img src="https://raw.githubusercontent.com/Abdull121/Abdull121/output/github-contribution-grid-snake-dark.svg" alt="Snake eating my GitHub contributions" />
+  </picture>
+</p>
+
+---
+
+## 🤝 Let's work together
+
+Have an app to build, a stuck codebase, or a workflow to automate? Let's talk.
+
+<p align="center">
+  <a href="https://abdullahdev.engineer/contact/"><img src="https://img.shields.io/badge/Discuss_your_project-EC6A2E?style=for-the-badge&logo=rocket&logoColor=white" alt="Discuss your project" /></a>
+  <a href="https://www.fiverr.com/muhammadabdu464"><img src="https://img.shields.io/badge/Hire_me_on_Fiverr-1DBF73?style=for-the-badge&logo=fiverr&logoColor=white" alt="Hire me on Fiverr" /></a>
+  <a href="https://www.linkedin.com/in/abdullah121/"><img src="https://img.shields.io/badge/Connect_on_LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="Connect on LinkedIn" /></a>
+</p>
+
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:EC6A2E,100:181D23&height=120&section=footer" alt="" width="100%" />
+</p>
