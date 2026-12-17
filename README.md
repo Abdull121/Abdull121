@@ -5,9 +5,9 @@
 
 <p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stack-dark.svg" /><img src="profile/cards/stack-light.svg" width="100%" alt="Tech stack: React Native, Expo, React, Next.js, TypeScript, JavaScript, Tailwind CSS, Node.js, Python, FastAPI, Supabase, Appwrite, Firebase, PostgreSQL, n8n, Vercel" /></picture></p>
 
-<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stats-dark.svg" /><img src="profile/cards/stats-light.svg" width="49%" alt="518 commits, 4 pull requests, 2 issues, 17 stars, 34 public repos" /></picture> <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/languages-dark.svg" /><img src="profile/cards/languages-light.svg" width="49%" alt="Languages: JavaScript 69%, PHP 13%, TypeScript 10%, C# 3%, C++ 3%, Python 1%, Other 1%" /></picture></p>
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stats-dark.svg" /><img src="profile/cards/stats-light.svg" width="49%" alt="468 commits, 4 pull requests, 2 issues, 17 stars, 34 public repos" /></picture> <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/languages-dark.svg" /><img src="profile/cards/languages-light.svg" width="49%" alt="Languages: JavaScript 70%, PHP 13%, TypeScript 9%, C# 3%, C++ 3%, Python 1%, Other 1%" /></picture></p>
 
-<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/streak-dark.svg" /><img src="profile/cards/streak-light.svg" width="100%" alt="1,235 contributions since 2021-11-08" /></picture></p>
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/streak-dark.svg" /><img src="profile/cards/streak-light.svg" width="100%" alt="1,234 contributions since 2021-11-08" /></picture></p>
 
 <p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/projects-title-dark.svg" /><img src="profile/cards/projects-title-light.svg" width="100%" alt="Featured work" /></picture></p>
 
