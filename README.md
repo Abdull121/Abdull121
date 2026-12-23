@@ -79,8 +79,8 @@ I'm a software engineer who builds web and mobile products that solve real busin
       <a href="https://abdullahdev.engineer/projects/konceptcentral-mobile/">Case study</a> · <a href="https://play.google.com/store/apps/details?id=com.abdulldev.timeclockingkonceptnext">Google Play</a>
     </td>
     <td width="50%" valign="top">
-      <p align="center"><a href="https://abdullahdev.engineer/projects/baby-mart/"><img src="https://abdullahdev.engineer/babymart.webp" alt="Baby Mart E-commerce Mobile App" height="220" /></a></p>
-      <h3>🛍️ Baby Mart E-commerce App</h3>
+      <p align="center"><a href="https://abdullahdev.engineer/projects/baby-mart/"><img src="https://abdullahdev.engineer/babymart.webp" alt="E-commerce Mobile App" height="220" /></a></p>
+      <h3>🛍️ E-commerce Mobile App</h3>
       <p>A shopping app for baby care products with search and filters, Google sign-in, cart, order tracking and push notifications — live on Google Play.</p>
       <p><code>React Native</code> <code>Expo</code> <code>NativeWind</code> <code>Appwrite</code></p>
       <a href="https://abdullahdev.engineer/projects/baby-mart/">Case study</a> · <a href="https://play.google.com/store/apps/details?id=com.babymart.app">Google Play</a>
